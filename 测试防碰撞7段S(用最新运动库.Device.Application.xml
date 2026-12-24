@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Symbolconfiguration xmlns="http://www.3s-software.com/schemas/Symbolconfiguration.xsd">
+  <Header>
+    <Version>3.5.14.0</Version>
+    <SymbolConfigObject version="4.5.2.0" runtimeid="3.5.18.40" libversion="4.5.0.0" compiler="3.5.20.40" lmm="3.5.20.50" profile="CODESYS V3.5 SP20 Patch 5+" settings="LayoutCalculator=CompatibilityClientSideLayoutCalculator" />
+    <ProjectInfo name="测试防碰撞7段S(用最新运动库" devicename="Device" appname="Application" />
+  </Header>
+  <TypeList>
+    <TypeSimple name="T_DINT" size="4" swapsize="4" typeclass="DInt" iecname="DINT" />
+    <TypeSimple name="T_INT" size="2" swapsize="2" typeclass="Int" iecname="INT" />
+    <TypeSimple name="T_LREAL" size="8" swapsize="8" typeclass="LReal" iecname="LREAL" />
+    <TypeSimple name="T_UDINT" size="4" swapsize="4" typeclass="UDInt" iecname="UDINT" />
+    <TypeSimple name="T_UINT" size="2" swapsize="2" typeclass="UInt" iecname="UINT" />
+    <TypeArray name="T_ARRAY__1__1000__OF_UINT" size="2000" nativesize="2000" typeclass="Array" iecname="ARRAY [1..1000] OF UINT" basetype="T_UINT">
+      <ArrayDim minrange="1" maxrange="1000" />
+    </TypeArray>
+    <TypeUserDef name="T_MoverMonitorInfo" size="24" nativesize="24" typeclass="Userdef" pouclass="STRUCTURE" iecname="MoverMonitorInfo">
+      <UserDefElement iecname="id" type="T_UINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="state" type="T_UINT" byteoffset="2" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="lane_id" type="T_UINT" byteoffset="4" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="road_id" type="T_UINT" byteoffset="6" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="current" type="T_INT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="error_id" type="T_UINT" byteoffset="10" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="velocity" type="T_DINT" byteoffset="12" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="ex_status" type="T_UDINT" byteoffset="16" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="road_position" type="T_DINT" byteoffset="20" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsFaultMessage" size="4" nativesize="4" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsFaultMessage">
+      <UserDefElement iecname="owner_id" type="T_UINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="fault_code" type="T_UINT" byteoffset="2" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsLaneMonitor" size="16" nativesize="16" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsLaneMonitor">
+      <UserDefElement iecname="id" type="T_UINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="communication_state" type="T_UINT" byteoffset="2" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="first_state" type="T_UINT" byteoffset="4" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="first_error_id" type="T_UINT" byteoffset="6" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="second_state" type="T_UINT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="second_error_id" type="T_UINT" byteoffset="10" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="physics_type" type="T_UINT" byteoffset="12" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="reserved" type="T_UINT" byteoffset="14" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsRxPdo" size="32" nativesize="32" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsRxPdo">
+      <UserDefElement iecname="SubPDO1" type="T_UDINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO2" type="T_UDINT" byteoffset="4" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO3" type="T_UDINT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO4" type="T_UDINT" byteoffset="12" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO5" type="T_UDINT" byteoffset="16" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO6" type="T_UDINT" byteoffset="20" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO7" type="T_UDINT" byteoffset="24" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO8" type="T_UDINT" byteoffset="28" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsTrackMonitor" size="12" nativesize="12" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsTrackMonitor">
+      <UserDefElement iecname="state" type="T_UINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="error_id" type="T_UINT" byteoffset="2" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="init_state" type="T_UINT" byteoffset="4" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="mover_count" type="T_UINT" byteoffset="6" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="lane_count" type="T_UINT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="error_node" type="T_INT" byteoffset="10" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsTxPdo" size="44" nativesize="44" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsTxPdo">
+      <UserDefElement iecname="comm_state" type="T_UINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="NC" type="T_UINT" byteoffset="2" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO1" type="T_UDINT" byteoffset="4" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO2" type="T_UDINT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO3" type="T_UDINT" byteoffset="12" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO4" type="T_UDINT" byteoffset="16" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO5" type="T_UDINT" byteoffset="20" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO6" type="T_UDINT" byteoffset="24" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO7" type="T_UDINT" byteoffset="28" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO8" type="T_UDINT" byteoffset="32" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO9" type="T_UDINT" byteoffset="36" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="SubPDO10" type="T_UDINT" byteoffset="40" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_MotorOutputs" size="22" nativesize="22" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_MotorOutputs">
+      <UserDefElement iecname="actived_mover_count" type="T_UINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="road_period_pos" type="T_UDINT" byteoffset="2" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="line_type" type="T_UINT" byteoffset="6" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="state" type="T_UINT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="init_state" type="T_UINT" byteoffset="10" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="config_mover_count" type="T_INT" byteoffset="12" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="init_progress" type="T_LREAL" byteoffset="14" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_MotorSdoRequest" size="12" nativesize="12" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_MotorSdoRequest">
+      <UserDefElement iecname="slave_addr" type="T_UINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="index" type="T_UINT" byteoffset="2" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="subindex" type="T_UINT" byteoffset="4" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="data_len" type="T_UINT" byteoffset="6" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="data" type="T_UDINT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_MotorSdoResult" size="12" nativesize="12" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_MotorSdoResult">
+      <UserDefElement iecname="state" type="T_UDINT" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="error_id" type="T_UDINT" byteoffset="4" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="data" type="T_UDINT" byteoffset="8" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeArray name="T_ARRAY__0__19__OF_ST_MotorSdoRequest" size="240" nativesize="240" typeclass="Array" iecname="ARRAY [0..19] OF ST_MotorSdoRequest" basetype="T_ST_MotorSdoRequest">
+      <ArrayDim minrange="0" maxrange="19" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__19__OF_ST_MotorSdoResult" size="240" nativesize="240" typeclass="Array" iecname="ARRAY [0..19] OF ST_MotorSdoResult" basetype="T_ST_MotorSdoResult">
+      <ArrayDim minrange="0" maxrange="19" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__255__OF_MoverMonitorInfo" size="6144" nativesize="6144" typeclass="Array" iecname="ARRAY [0..255] OF MoverMonitorInfo" basetype="T_MoverMonitorInfo">
+      <ArrayDim minrange="0" maxrange="255" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__999__OF_ST_FtsLaneMonitor" size="16000" nativesize="16000" typeclass="Array" iecname="ARRAY [0..999] OF ST_FtsLaneMonitor" basetype="T_ST_FtsLaneMonitor">
+      <ArrayDim minrange="0" maxrange="999" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__0__9__OF_ST_FtsFaultMessage" size="40" nativesize="40" typeclass="Array" iecname="ARRAY [0..9] OF ST_FtsFaultMessage" basetype="T_ST_FtsFaultMessage">
+      <ArrayDim minrange="0" maxrange="9" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__1__1000__OF_ST_FtsRxPdo" size="32000" nativesize="32000" typeclass="Array" iecname="ARRAY [1..1000] OF ST_FtsRxPdo" basetype="T_ST_FtsRxPdo">
+      <ArrayDim minrange="1" maxrange="1000" />
+    </TypeArray>
+    <TypeArray name="T_ARRAY__1__1000__OF_ST_FtsTxPdo" size="44000" nativesize="44000" typeclass="Array" iecname="ARRAY [1..1000] OF ST_FtsTxPdo" basetype="T_ST_FtsTxPdo">
+      <ArrayDim minrange="1" maxrange="1000" />
+    </TypeArray>
+    <TypeUserDef name="T_ST_FtsAlarm" size="40" nativesize="40" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsAlarm">
+      <UserDefElement iecname="fault_message" type="T_ARRAY__0__9__OF_ST_FtsFaultMessage" byteoffset="0" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsInputImage" size="46000" nativesize="46000" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsInputImage">
+      <UserDefElement iecname="TxPDO" type="T_ARRAY__1__1000__OF_ST_FtsTxPdo" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="precise_pos_direct" type="T_ARRAY__1__1000__OF_UINT" byteoffset="44000" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsLineMonitor" size="22156" nativesize="22156" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsLineMonitor">
+      <UserDefElement iecname="track_monitor_info" type="T_ST_FtsTrackMonitor" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="lane_monitor_info" type="T_ARRAY__0__999__OF_ST_FtsLaneMonitor" byteoffset="12" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="mover_monitor_info" type="T_ARRAY__0__255__OF_MoverMonitorInfo" byteoffset="16012" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_FtsOutputImage" size="76000" nativesize="76000" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_FtsOutputImage">
+      <UserDefElement iecname="RxPDO" type="T_ARRAY__1__1000__OF_ST_FtsRxPdo" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="TxPDO" type="T_ARRAY__1__1000__OF_ST_FtsTxPdo" byteoffset="32000" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+    <TypeUserDef name="T_ST_MotorSdoChannel" size="960" nativesize="960" typeclass="Userdef" pouclass="STRUCTURE" iecname="ST_MotorSdoChannel">
+      <UserDefElement iecname="write_buffer" type="T_ARRAY__0__19__OF_ST_MotorSdoRequest" byteoffset="0" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="write_state" type="T_ARRAY__0__19__OF_ST_MotorSdoResult" byteoffset="240" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="read_buffer" type="T_ARRAY__0__19__OF_ST_MotorSdoRequest" byteoffset="480" vartype="VAR" access="ReadWrite" />
+      <UserDefElement iecname="read_state" type="T_ARRAY__0__19__OF_ST_MotorSdoResult" byteoffset="720" vartype="VAR" access="ReadWrite" />
+    </TypeUserDef>
+  </TypeList>
+  <NodeList>
+    <Node name="Application">
+      <Node name="GVL_FTS_PDO">
+        <Node name="FTSInput" type="T_ST_FtsInputImage" access="ReadWrite" />
+        <Node name="FTSOutput" type="T_ST_FtsOutputImage" access="ReadWrite" />
+      </Node>
+      <Node name="GVL_FTS_Sdo">
+        <Node name="SDOChannel" type="T_ST_MotorSdoChannel" access="ReadWrite" />
+      </Node>
+      <Node name="GVL_FTS_Status">
+        <Node name="FerryAlarm" type="T_ST_FtsAlarm" access="ReadWrite" />
+        <Node name="LaneAlarm" type="T_ST_FtsAlarm" access="ReadWrite" />
+        <Node name="LineMonitor" type="T_ST_FtsLineMonitor" access="ReadWrite" />
+        <Node name="MoverAlarm" type="T_ST_FtsAlarm" access="ReadWrite" />
+        <Node name="Outputs" type="T_ST_MotorOutputs" access="ReadWrite" />
+        <Node name="TrackAlarm" type="T_ST_FtsAlarm" access="ReadWrite" />
+      </Node>
+    </Node>
+  </NodeList>
+</Symbolconfiguration>

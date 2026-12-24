@@ -1,0 +1,8 @@
+# CODESYS lock, user options, and build cache files
+*.~u
+*.opt
+*.precompilecache
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*_RECOVERED_*.project

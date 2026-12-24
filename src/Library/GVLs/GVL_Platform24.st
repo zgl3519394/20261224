@@ -1,0 +1,13 @@
+// PATH: _root/Device/Plc Logic/Application/Library/GVLs/GVL_Platform24
+// === DECLARATION ===
+VAR_GLOBAL
+	lastAtomicResult:UDINT;
+	lastTimeResult:UDINT;
+	lastDiagnosticResult:UDINT;
+END_VAR
+
+VAR_GLOBAL CONSTANT
+	ADSLOG_MSGTYPE_HINT:DWORD:=1;
+	ADSLOG_MSGTYPE_WARN:DWORD:=2;
+	ADSLOG_MSGTYPE_ERROR:DWORD:=4;
+END_VAR

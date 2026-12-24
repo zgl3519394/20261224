@@ -1,0 +1,17 @@
+// PATH: _root/Device/Plc Logic/Application/DUTs/FTS_typ/cia402State_enum
+// === DECLARATION ===
+{attribute 'qualified_only'}
+{attribute 'strict'}
+TYPE cia402State_enum :
+(
+	STATUS_NOT_READY_TO_SWITCH_ON,
+	STATUS_SWITCH_ON_DISABLE,
+	STATUS_READY_TO_SWITCH_ON,
+	STATUS_SWITCH_ON,
+	STATUS_OPERATION_ENABLE,
+	STATUS_QUICK_STOP_ACTIVE,
+	STATUS_FAULTRE_ACTION_ACTIVE,
+	STATUS_FAULTRE_ACTIVE 
+);
+END_TYPE
+
